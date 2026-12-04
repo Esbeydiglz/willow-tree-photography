@@ -149,8 +149,8 @@
 
         <p>
             I would love to hear more about you and what
-            you have in mind for your session.
-            Fill out the form below and let's start planning!
+            you'd like to get out of your session.
+            Please fill out the form below and let's start planning!
         </p>
 
         <p>PA-based | Now available for travel!</p>
@@ -162,7 +162,7 @@
 
             <div class="col-md-8">
 
-                <form onsubmit="return submitInquiry()">
+                <form>
 
                     <div class="row">
 
@@ -253,9 +253,13 @@
                     </div>
 
                     <div class="text-center">
-                        <button type="submit" class="btn btn-primary">
+                        <button type="button"
+                                class="btn btn-primary"
+                                onclick="submitInquiry()">
                             Send Inquiry
                         </button>
+
+                        <p id="confirmation"></p>
                     </div>
 
                 </form>
@@ -288,8 +292,8 @@
 
 <script>
     function submitInquiry() {
-        alert("Thank you for your inquiry!");
-        return false;
+        let answer = document.getElementById("confirmation");
+        answer.innerHTML = "Thank you for your inquiry!";
     }
 </script>
 

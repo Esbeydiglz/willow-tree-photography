@@ -191,9 +191,9 @@
         <h2>Photography for Every Season of Life</h2>
 
         <p>
-            From everyday moments to life's biggest milestones,
-            my photography focuses on genuine connections
-            and memories that feel like you.
+          From everyday moments to life's biggest milestones, 
+          my photography focuses on capturing the little moments
+         in between and creating memories that bring you right back to how it all felt.
         </p>
     </section>
 
@@ -385,44 +385,24 @@
 
 <script>
     function showWeather() {
-        var answer = document.getElementById("weather-answer");
+    let answer = document.getElementById("weather-answer");
+    answer.innerHTML = "A little cloud cover doesn't have to ruin your session! Cloudy days can create beautiful, soft lighting, and we can always explore indoor options if needed. If the weather becomes unsafe, we'll work together to find another date that works for everyone.";
+}
 
-        if (answer.innerHTML == "") {
-            answer.innerHTML = "A little cloud cover doesn't have to ruin your session! Cloudy days can create beautiful, soft lighting, and we can always explore indoor options if needed. If the weather becomes unsafe, we'll work together to find another date that works for everyone.";
-        } else {
-            answer.innerHTML = "";
-        }
-    }
+function showPets() {
+    let answer = document.getElementById("pets-answer");
+    answer.innerHTML = "Absolutely! Furry friends are always welcome as long as our chosen location allows pets.";
+}
 
-    function showPets() {
-        var answer = document.getElementById("pets-answer");
+function showTravel() {
+    let answer = document.getElementById("travel-answer");
+    answer.innerHTML = "Yes! I'm always excited to explore new places. Travel fees may vary depending on the location.";
+}
 
-        if (answer.innerHTML == "") {
-            answer.innerHTML = "Absolutely! Furry friends are always welcome as long as our chosen location allows pets.";
-        } else {
-            answer.innerHTML = "";
-        }
-    }
-
-    function showTravel() {
-        var answer = document.getElementById("travel-answer");
-
-        if (answer.innerHTML == "") {
-            answer.innerHTML = "Yes! I'm always excited to explore new places. Travel fees may vary depending on the location.";
-        } else {
-            answer.innerHTML = "";
-        }
-    }
-
-    function showComfort() {
-        var answer = document.getElementById("comfort-answer");
-
-        if (answer.innerHTML == "") {
-            answer.innerHTML = "That's completely okay! I'll provide some gentle guidance and fun prompts to help you feel comfortable while capturing those natural and candid moments.";
-        } else {
-            answer.innerHTML = "";
-        }
-    }
+function showComfort() {
+    let answer = document.getElementById("comfort-answer");
+    answer.innerHTML = "That's completely okay! I'll provide some gentle guidance and fun prompts to help you feel comfortable while capturing those natural and candid moments.";
+}
 </script>
 
 </body>
